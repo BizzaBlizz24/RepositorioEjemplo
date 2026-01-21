@@ -1,0 +1,15 @@
+const a = 1;
+const a = 2; // no se puede redeclarar la variable a porque ya fue declarada, ademas aunque no sea redeclarada no puede cambiar porque es una constante
+let b = 1;
+b = 2; // las variables let pueden reasignarse
+let b = 3; // no se puede redeclarar la variable b porque ya fue declarada
+
+var c = 1;
+var c = 2; // permitido con var (riesgo de pisar valores)
+
+for (var i = 0; i < 3; i++) {
+setTimeout(() => console.log('var i =', i), 0); // 3, 3, 3
+}
+for (let j = 0; j < 3; j++) {
+setTimeout(() => console.log('let j =', j), 0); // 0, 1, 2
+}
